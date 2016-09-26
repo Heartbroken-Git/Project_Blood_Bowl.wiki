@@ -34,3 +34,4 @@ Use ++i instead of i++
 Attributes starts with lower case and ends with _, for example: attributeExample_
 
 Constants written entirely in upper case, for example: CONSTANTEXAMPLE
+
