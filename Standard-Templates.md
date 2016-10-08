@@ -92,3 +92,24 @@ In order to produce the same documentation at all times these writing standards 
 * _@brief_ must be followed by a short description of the purpose of the class
 * _@details_ (**optional**) can be used to give a longer description of the uses of the class
 * _@author_ (**semi-optional**) must be placed and followed by the author of the class should the file have several authors
+
+### Notes, remarks and other comments on documentation
+**Purely optional fields that can be added to _Doxygen_ comments field to provide particular comments or insights on what follows.**
+```c++
+/**
+ * @attention
+ * @bug
+ * @example
+ * @note 
+ * @remark
+ * @sa
+ * @todo
+ */
+```
+* _@attention_ can be used to bring to the attention of the user a particular information
+* _@bug_ (**should be avoided**) can be used to warn the user of a particular bug plaguing the documented code, use _GitHub_'s issues tracker instead
+* _@example_ can be used to provide an example of use of the documented code
+* _@note_ can be used to add a note related to the documented code such as its temporal complexity
+* _@remark_ can be used to give an insightful remark to the user about the workings of the documented code
+* _@sa_ can be used to link some documented code to some other code and explain how they are related
+* _@todo_ (**should be avoided**) can be used to provide a list of features to be added to the documented code, use the todo list available on _GitHub_'s issues tracker
