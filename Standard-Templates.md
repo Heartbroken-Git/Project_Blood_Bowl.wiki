@@ -39,7 +39,6 @@ Constants written entirely in upper case, for example: _CONSTANTEXAMPLE_
 _Doxygen_ software used to automate the production of the documentation.
 In order to produce the same documentation at all times these writing standards for the _Doxygen_ comments are to be followed :
 
-:warning: _NOT YET TESTED_ :warning:
 ### File documentation
 **Must be placed at the header of every source file (except if license terms require the license to go first in which case it should immediately follow it).**
 ```c++
